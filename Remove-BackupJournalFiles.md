@@ -1,18 +1,11 @@
----
-external help file: JournalCli.dll-Help.xml
-Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
-schema: 2.0.0
----
-
-# Remove-OldFiles
+# Remove-BackupJournalFiles
 
 ## SYNOPSIS
 
 ## SYNTAX
 
 ```
-Remove-OldFiles [-DryRun] [-RootDirectory <String>] [<CommonParameters>]
+Remove-BackupJournalFiles [-DryRun] [-RootDirectory <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
