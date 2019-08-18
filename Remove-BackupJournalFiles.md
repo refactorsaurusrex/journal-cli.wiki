@@ -1,3 +1,9 @@
+---
+external help file: JournalCli.dll-Help.xml
+Module Name: JournalCli
+schema: 2.0.0
+---
+
 # Remove-BackupJournalFiles
 
 ## SYNOPSIS
@@ -38,7 +44,7 @@ Accept wildcard characters: False
 ```
 
 ### -RootDirectory
-{{ Fill RootDirectory Description }}
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String

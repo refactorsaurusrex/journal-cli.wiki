@@ -1,3 +1,9 @@
+---
+external help file: JournalCli.dll-Help.xml
+Module Name: JournalCli
+schema: 2.0.0
+---
+
 # ConvertTo-Yaml
 
 ## SYNOPSIS
@@ -62,8 +68,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### System.Management.Automation.PSObject
+
 ## OUTPUTS
 
+### System.String
 ## NOTES
 
 ## RELATED LINKS

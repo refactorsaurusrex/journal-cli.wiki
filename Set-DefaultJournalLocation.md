@@ -1,13 +1,14 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
 # Set-DefaultJournalLocation
 
 ## SYNOPSIS
+
+Sets the default location on disk for the journal.
 
 ## SYNTAX
 
@@ -16,21 +17,21 @@ Set-DefaultJournalLocation [-Location] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Setting the default location for the journal allows you to omit the `-RootDirectory` parameter from most other `JournalCli` cmdlets. Further, you can have one _default_ journal location while also maintaining other, secondary locations where additional journals are stored. When executing commands against a secondary journal location, the `-RootDirectory` will be necessary in order to override the default.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Set-DefaultJournalLocation C:\Users\EHumperdinck\Documents\Journal
 ```
 
-{{ Add example description here }}
+Sets the default journal location to `C:\Users\EHumperdinck\Documents\Journal`
 
 ## PARAMETERS
 
 ### -Location
-{{ Fill Location Description }}
+The full path to the default journal's root directory.
 
 ```yaml
 Type: String
@@ -49,8 +50,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
+### None
 ## NOTES
 
 ## RELATED LINKS

@@ -1,13 +1,14 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
 # Open-BackupLocation
 
 ## SYNOPSIS
+
+Opens the journal backup location, using the default application. 
 
 ## SYNTAX
 
@@ -16,7 +17,7 @@ Open-BackupLocation [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+If the journal backup location has previously been saved, this command will open that directory 
 
 ## EXAMPLES
 
@@ -34,8 +35,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
+### System.Object
 ## NOTES
 
 ## RELATED LINKS

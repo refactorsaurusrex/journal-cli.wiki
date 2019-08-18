@@ -1,7 +1,6 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
@@ -26,17 +25,20 @@ Creates a new markdown-based journal entry file in the specified root directory.
 New-JournalEntry
 ```
 
+Creates a new journal entry for today.
+
 ### EXAMPLE 2
+
 ```
 New-JournalEntry -DateOffset -1
 ```
 
+Creates a new journal entry for yesterday.
+
 ## PARAMETERS
 
 ### -DateOffset
-An integer representing the number of days to offset from today's date.
-For example, -1 represents yesterday.
-The default is 0, meaning today.
+An integer representing the number of days to offset from today's date. For example, -1 represents yesterday. The default is 0, meaning today.
 
 ```yaml
 Type: Int32
@@ -51,7 +53,7 @@ Accept wildcard characters: False
 ```
 
 ### -RootDirectory
-{{ Fill RootDirectory Description }}
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String
@@ -70,8 +72,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
+### None
 ## NOTES
 
 ## RELATED LINKS

@@ -1,14 +1,13 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
 # Get-JournalIndex
 
 ## SYNOPSIS
-This is the cmdlet synopsis.
+Dynamically creates an index of all journal entries. 
 
 ## SYNTAX
 
@@ -18,23 +17,31 @@ Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeHeaders] [-R
 ```
 
 ## DESCRIPTION
-This is part of the longer cmdlet description.
-
-This is also part of the longer cmdlet description.
+Dynamically creates an index of all journal entries by tag and count. Use this to see which tags have been used, how often the tags have been used, and to which journal entries tags have been applied. This index is always created on the fly and is never cached. 
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-JournalIndex
+
+Tag          Count Entries
+---          ----- -------
+work           120 {2018.01.08, 2018.01.09, 2018.01.10, 2018.01.11…}
+vacation        42 {2018.01.26, 2018.01.27, 2018.01.28, 2018.01.29…}
+family          36 {2018.01.13, 2018.02.21, 2018.02.24, 2018.02.26…}
+relaxing        33 {2018.01.06, 2018.01.07, 2018.01.11, 2018.01.13…}
+big-event       32 {2018.01.16, 2018.01.25, 2018.03.02, 2018.04.13…}
+coding          28 {2018.02.22, 2018.02.26, 2018.03.03, 2018.03.04…}
+work-drama      20 {2018.01.24, 2018.03.15, 2018.04.13, 2018.04.14…}
 ```
 
-{{ Add example description here }}
+A truncated view of a journal index.
 
 ## PARAMETERS
 
 ### -Direction
-{{ Fill Direction Description }}
+The sort order.
 
 ```yaml
 Type: String
@@ -50,7 +57,7 @@ Accept wildcard characters: False
 ```
 
 ### -IncludeHeaders
-{{ Fill IncludeHeaders Description }}
+Includes the collection of headers that exist in each journal entry. Headers are defined as lines that begin with a `#` character. This is useful if you write journal entries that include headers for different subtopics. 
 
 ```yaml
 Type: SwitchParameter
@@ -65,7 +72,7 @@ Accept wildcard characters: False
 ```
 
 ### -OrderBy
-{{ Fill OrderBy Description }}
+The sort field.
 
 ```yaml
 Type: String
@@ -81,7 +88,7 @@ Accept wildcard characters: False
 ```
 
 ### -RootDirectory
-{{ Fill RootDirectory Description }}
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String
@@ -100,9 +107,12 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
 ### JournalCli.JournalIndex
+
 ## NOTES
 
 ## RELATED LINKS

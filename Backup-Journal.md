@@ -1,3 +1,9 @@
+---
+external help file: JournalCli.dll-Help.xml
+Module Name: JournalCli
+schema: 2.0.0
+---
+
 # Backup-Journal
 
 ## SYNOPSIS
@@ -111,7 +117,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
+
+### None
 
 ## NOTES
 

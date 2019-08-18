@@ -1,13 +1,14 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
 # Get-JournalEntriesByTag
 
 ## SYNOPSIS
+
+Returns a collection of journal entries that contain the specified tags.
 
 ## SYNTAX
 
@@ -16,21 +17,25 @@ Get-JournalEntriesByTag -Tags <String[]> [-IncludeHeaders] [-RootDirectory <Stri
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Returns a list of all journal entries that contain at least one of the specified tags. (Boolean `OR` operation, not `AND`.) Optionally includes all headers contained in the returned entry list. A header is any line that begins with a `#` character. 
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-JournalEntriesByTag -Tags dads-visit -IncludeHeaders
+
+Tag        Count Entries
+---        ----- -------
+dads-visit     1 {2019.05.09}
 ```
 
-{{ Add example description here }}
+Returns all journal entries that include the tag `dads-visit`. `Headers` are contained in each entry object. Hint: Review the documentation for `ConvertTo-Yaml` for instructions for making this result more human-readable.
 
 ## PARAMETERS
 
 ### -IncludeHeaders
-{{ Fill IncludeHeaders Description }}
+Includes the collection of headers that exist in each journal entry. Headers are defined as lines that begin with a `#` character. This is useful if you write journal entries that include headers for different subtopics. 
 
 ```yaml
 Type: SwitchParameter
@@ -45,7 +50,7 @@ Accept wildcard characters: False
 ```
 
 ### -RootDirectory
-{{ Fill RootDirectory Description }}
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String
@@ -60,7 +65,7 @@ Accept wildcard characters: False
 ```
 
 ### -Tags
-{{ Fill Tags Description }}
+One or more tags to search for in the journal. Note that entries are returned that contain _any_ of the tags provided, not _all_ tags.
 
 ```yaml
 Type: String[]
@@ -79,8 +84,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
+### JournalCli.JournalIndexEntry[]
 ## NOTES
 
 ## RELATED LINKS

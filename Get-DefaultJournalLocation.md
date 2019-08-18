@@ -1,13 +1,14 @@
 ---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
-online version: https://github.com/refactorsaurusrex/journal-cli/wiki
 schema: 2.0.0
 ---
 
 # Get-DefaultJournalLocation
 
 ## SYNOPSIS
+
+Returns the journal's saved default location on disk, if one exists. 
 
 ## SYNTAX
 
@@ -16,16 +17,16 @@ Get-DefaultJournalLocation [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This cmdlet returns the default journal location, if one has previously been saved using the `Set-DefaultJournalLocation` cmdlet.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-DefaultJournalLocation
 ```
 
-{{ Add example description here }}
+Gets the default location, if one has been saved.
 
 ## PARAMETERS
 
@@ -34,7 +35,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
+
+### System.String
 
 ## NOTES
 
