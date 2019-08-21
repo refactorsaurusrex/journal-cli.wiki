@@ -1,4 +1,21 @@
-Welcome to the journal-cli wiki!
+# Welcome!
+
+## Background
+
+## Installation
+
+## General Usage
+
+- Creating a new journal
+- Adding new entries
+
+## Searching
+
+## Backups
+
+## Privacy & Security
+
+
 
 # Getting Started
 
@@ -10,7 +27,7 @@ Welcome to the journal-cli wiki!
   - Veracrypt / Cryptomator / other solution
 - List of available commands
 
-# Cmdlets
+# Cmdlet Index
 
 - [Backup-Journal](https://github.com/refactorsaurusrex/journal-cli/wiki/Backup-Journal)
 - [ConvertTo-Yaml](https://github.com/refactorsaurusrex/journal-cli/wiki/ConvertTo-Yaml)
