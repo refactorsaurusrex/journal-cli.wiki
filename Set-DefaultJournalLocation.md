@@ -1,8 +1,8 @@
----
+```
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
 schema: 2.0.0
----
+```
 
 # Set-DefaultJournalLocation
 
