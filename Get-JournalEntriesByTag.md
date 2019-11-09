@@ -48,7 +48,7 @@ Dynamically generates an index of journal entries, filtered by tags and/or dates
 
 ## EXAMPLES
 
-> See the [recipes page](/docs/recipes) for examples of paginating through the full text content of each entry.
+> See the [recipes page](https://journalcli.me/docs/recipes) for examples of paginating through the full text content of each entry.
 
 ### Example 1
 
