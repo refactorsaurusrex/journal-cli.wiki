@@ -14,12 +14,12 @@ schema: 2.0.0
 
 ```
 New-CompiledJournalEntry 
-	[-From <DateTime>] 
-	[-To <DateTime>] 
-	[-Tags <String[]>] 
-	[-Location <String>]
-	[-Entries <PSObject<>]
- 	[<CommonParameters>]
+  [-From <DateTime>] 
+  [-To <DateTime>] 
+  [-Tags <String[]>] 
+  [-Location <String>]
+  [-Entries <PSObject<>]
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION

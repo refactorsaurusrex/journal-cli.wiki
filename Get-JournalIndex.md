@@ -14,13 +14,13 @@ Dynamically generates an index of all journal entries.
 
 ```
 Get-JournalIndex 
-	[-OrderBy <String>] 
-	[-Direction <String>] 
-	[-IncludeBodies]
- 	[-From <DateTime>] 
- 	[-To <DateTime>] 
- 	[-Location <String>] 
- 	[<CommonParameters>]
+  [-OrderBy <String>] 
+  [-Direction <String>] 
+  [-IncludeBodies]
+  [-From <DateTime>] 
+  [-To <DateTime>] 
+  [-Location <String>] 
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION

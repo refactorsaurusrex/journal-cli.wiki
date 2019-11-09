@@ -15,18 +15,18 @@ schema: 2.0.0
 ### All (Default)
 ```
 Get-ReadmeEntries 
-	[-All] 
-	[-Location <String>] 
-	[<CommonParameters>]
+  [-All] 
+  [-Location <String>] 
+  [<CommonParameters>]
 ```
 
 ### Range
 ```
 Get-ReadmeEntries 
-	[-Period <String>] 
-	[-Duration <Int32>] 
-	[-Location <String>]
-	[<CommonParameters>]
+  [-Period <String>] 
+  [-Duration <Int32>] 
+  [-Location <String>]
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION

@@ -15,32 +15,32 @@ Returns an index of journal entries which include the specified tags.
 ### Any (Default)
 ```
 Get-JournalEntriesByTag 
-	-Tags <String[]> 
-	[-IncludeBodies] 
-	[-Any] 
-	[-Location <String>]
-	[<CommonParameters>]
+  -Tags <String[]> 
+  [-IncludeBodies] 
+  [-Any] 
+  [-Location <String>]
+  [<CommonParameters>]
 ```
 
 ### All
 ```
 Get-JournalEntriesByTag 
-	-Tags <String[]> 
-	[-IncludeBodies] 
-	[-All] 
-	[-Location <String>]
- 	[<CommonParameters>]
+  -Tags <String[]> 
+  [-IncludeBodies] 
+  [-All] 
+  [-Location <String>]
+  [<CommonParameters>]
 ```
 
 ### Range
 ```
 Get-JournalEntriesByTag 
-	-Tags <String[]> 
-	[-IncludeBodies] 
-	[-From <DateTime>] 
-	[-To <DateTime>]
- 	[-Location <String>] 
- 	[<CommonParameters>]
+  -Tags <String[]> 
+  [-IncludeBodies] 
+  [-From <DateTime>] 
+  [-To <DateTime>]
+  [-Location <String>] 
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION

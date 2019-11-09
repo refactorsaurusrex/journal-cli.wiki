@@ -14,11 +14,11 @@ Creates a complete backup of your journal entries.
 
 ```powershell
 Backup-Journal 
-	[-BackupLocation <String>] 
-	[-Password <String>] 
-	[-SaveParameters] 
-	[-Location <String>]
- 	[<CommonParameters>]
+  [-BackupLocation <String>] 
+  [-Password <String>] 
+  [-SaveParameters] 
+  [-Location <String>]
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION

@@ -14,10 +14,10 @@ schema: 2.0.0
 
 ```
 Rename-JournalTag 
-	-OldName <String> 
-	-NewName <String> 
-	[-DryRun] 
-	[-Location <String>] [<CommonParameters>]
+  -OldName <String> 
+  -NewName <String> 
+  [-DryRun] 
+  [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

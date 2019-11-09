@@ -14,11 +14,11 @@ Creates a new journal entry.
 
 ```
 New-JournalEntry 
-	[-DateOffset <Int32>] 
-	[-Tags <String[]>] 
-	[-Readme <String>]
-    [-Location <String>]
- 	[<CommonParameters>]
+  [-DateOffset <Int32>] 
+  [-Tags <String[]>] 
+  [-Readme <String>]
+  [-Location <String>]
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
