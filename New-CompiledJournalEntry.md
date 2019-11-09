@@ -1,17 +1,20 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
-# Remove-BackupJournalFiles
+# New-CompiledJournalEntry
 
 ## SYNOPSIS
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
 ```
-Remove-BackupJournalFiles [-DryRun] [-RootDirectory <String>] [<CommonParameters>]
+New-CompiledJournalEntry [-From <DateTime>] [-To <DateTime>] [-Tags <String[]>] [-Location <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,26 +31,56 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -DryRun
-{{ Fill DryRun Description }}
+### -From
+{{ Fill From Description }}
 
 ```yaml
-Type: SwitchParameter
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: False
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RootDirectory
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -Location
+{{ Fill Location Description }}
 
 ```yaml
 Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Tags
+{{ Fill Tags Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -To
+{{ Fill To Description }}
+
+```yaml
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
@@ -63,8 +96,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
+
 ## OUTPUTS
 
+### System.Object
 ## NOTES
 
 ## RELATED LINKS

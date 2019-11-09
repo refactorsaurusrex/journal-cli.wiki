@@ -1,13 +1,13 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # Set-DefaultJournalLocation
 
 ## SYNOPSIS
-
 Sets the default location on disk for the journal.
 
 ## SYNTAX
@@ -22,6 +22,7 @@ Setting the default location for the journal allows you to omit the `-RootDirect
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
 PS C:\> Set-DefaultJournalLocation C:\Users\EHumperdinck\Documents\Journal
 ```
@@ -54,7 +55,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### None
+### System.Object
 ## NOTES
 
 ## RELATED LINKS

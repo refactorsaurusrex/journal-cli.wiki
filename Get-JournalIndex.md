@@ -1,27 +1,29 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # Get-JournalIndex
 
 ## SYNOPSIS
-Dynamically creates an index of all journal entries. 
+Dynamically generates an index of all journal entries. 
 
 ## SYNTAX
 
 ```
-Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeHeaders] [-RootDirectory <String>]
- [<CommonParameters>]
+Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeBodies]
+ [-From <DateTime>] [-To <DateTime>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Dynamically creates an index of all journal entries by tag and count. Use this to see which tags have been used, how often the tags have been used, and to which journal entries tags have been applied. This index is always created on the fly and is never cached. 
+Dynamically generates an index of all journal entries by tag. Use this to see which tags have been used, how often the tags have been used, and to which journal entries tags have been applied. 
 
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
 PS C:\> Get-JournalIndex
 
@@ -51,13 +53,28 @@ Accepted values: Ascending, Descending
 
 Required: False
 Position: Named
-Default value: Descending
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -IncludeHeaders
-Includes the collection of headers that exist in each journal entry. Headers are defined as lines that begin with a `#` character. This is useful if you write journal entries that include headers for different subtopics. 
+### -From
+Filters the index to journal entries that were written on or after the specified date.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeBodies
+Includes the full text content of each returned journal entry. 
 
 ```yaml
 Type: SwitchParameter
@@ -66,7 +83,22 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: False
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -82,16 +114,16 @@ Accepted values: Count, Name
 
 Required: False
 Position: Named
-Default value: Count
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RootDirectory
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -To
+Filters the index to journal entries that were written on or before the specified date.
 
 ```yaml
-Type: String
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
@@ -111,7 +143,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### JournalCli.JournalIndex
+### `JournalCli.Core.JournalIndex<>`
 
 ## NOTES
 

@@ -1,13 +1,13 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # ConvertTo-Yaml
 
 ## SYNOPSIS
-
 Converts an object to a Yaml-formatted string.
 
 ## SYNTAX
@@ -22,9 +22,10 @@ Serializes any object into a Yaml-formatted string. This is also useful for maki
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
 PS C:\> Get-JournalEntriesByTag 
-  -RootDirectory J:\ -Tags dads-visit -IncludeHeaders | 
+  -Location J:\ -Tags dads-visit | 
   ConvertTo-Yaml
 
 #### Result ####
@@ -43,7 +44,7 @@ Entries:
   - '# Tuesday May 14, 2019'
 ```
 
-Get all entries that are tagged `dads-visit`, include headers from each entry, and display the results as yaml. Displaying the results as yaml makes it very consumable for a human reader. 
+Get all entries that are tagged `dads-visit` and display the results as yaml. Yaml is an easy to read format which works well for displaying text in a terminal window.
 
 ## PARAMETERS
 
@@ -72,6 +73,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ### System.String
+
 ## NOTES
 
 ## RELATED LINKS

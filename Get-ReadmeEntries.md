@@ -1,17 +1,25 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
-# Rename-JournalTags
+# Get-ReadmeEntries
 
 ## SYNOPSIS
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
+### All (Default)
 ```
-Rename-JournalTags [-DryRun] [-NoBackups] -OldName <String> -NewName <String> [-RootDirectory <String>]
+Get-ReadmeEntries [-IncludeFuture] [-All] [-Location <String>] [<CommonParameters>]
+```
+
+### Range
+```
+Get-ReadmeEntries [-IncludeFuture] [-Period <String>] [-Duration <Int32>] [-Location <String>]
  [<CommonParameters>]
 ```
 
@@ -29,8 +37,38 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -DryRun
-{{ Fill DryRun Description }}
+### -All
+{{ Fill All Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: All
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Duration
+{{ Fill Duration Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: Range
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeFuture
+{{ Fill IncludeFuture Description }}
 
 ```yaml
 Type: SwitchParameter
@@ -39,63 +77,34 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NewName
-{{ Fill NewName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -NoBackups
-{{ Fill NoBackups Description }}
+### -Location
+{{ Fill Location Description }}
 
 ```yaml
-Type: SwitchParameter
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -OldName
-{{ Fill OldName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RootDirectory
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -Period
+{{ Fill Period Description }}
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Range
 Aliases:
+Accepted values: Years, Months, Days
 
 Required: False
 Position: Named
@@ -113,7 +122,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### System.Object
+### JournalCli.Core.ReadmeJournalEntryCollection
+
 ## NOTES
 
 ## RELATED LINKS

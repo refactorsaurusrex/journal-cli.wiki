@@ -1,8 +1,9 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # New-JournalEntry
 
@@ -12,7 +13,8 @@ Creates a new journal entry.
 ## SYNTAX
 
 ```
-New-JournalEntry [-DateOffset <Int32>] [-RootDirectory <String>] [<CommonParameters>]
+New-JournalEntry [-DateOffset <Int32>] [-Tags <String[]>] [-Readme <String>] [-Location <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -21,11 +23,12 @@ Creates a new markdown-based journal entry file in the specified root directory.
 ## EXAMPLES
 
 ### EXAMPLE 1
+
 ```
-New-JournalEntry
+New-JournalEntry -Tags work,running,exciting-day
 ```
 
-Creates a new journal entry for today.
+Creates a new journal entry for today, tagged "running", "work", and "exciting-day".
 
 ### EXAMPLE 2
 
@@ -47,16 +50,71 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: 0
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RootDirectory
+### -Location
 The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Readme
+A date expressed as a string, or a duration of time from the date of the journal entry, when the journal entry should be re-read. 
+
+#### Date Expressions
+
+Date expressions are parsed using [.NET's DateTime.Parse()](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netcore-3.0) method which can successfully handle any common culture-specific formats. Examples valid for United States English include:
+
+- 11/8/2019
+- 11/8/19
+- 11.8.2019
+- 11-8-2019
+- Friday November 8, 2019
+
+#### Duration Expressions
+
+Valid durations are expressed as an integer, followed by a single space, followed by one of the following periods:
+
+- day(s)
+- week(s)
+- month(s)
+- year(s)
+
+Valid examples include:
+
+- "1 year"
+- "36 weeks"
+- "1024 days"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Tags
+An array of strings to apply to the entry as tags. Multiword tags should not have spaces. Instead, separate words by dashes or underscores.
+
+```yaml
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -76,10 +134,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### None
+### System.Object
 ## NOTES
 
 ## RELATED LINKS
-
-[The journal-cli wiki.](https://github.com/refactorsaurusrex/journal-cli/wiki)
-

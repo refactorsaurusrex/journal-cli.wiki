@@ -1,13 +1,13 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # Get-DefaultJournalLocation
 
 ## SYNOPSIS
-
 Returns the journal's saved default location on disk, if one exists. 
 
 ## SYNTAX
@@ -17,7 +17,7 @@ Get-DefaultJournalLocation [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This cmdlet returns the default journal location, if one has previously been saved using the `Set-DefaultJournalLocation` cmdlet.
+Returns the default journal location, if one has previously been saved using `Set-DefaultJournalLocation`.
 
 ## EXAMPLES
 
@@ -26,7 +26,7 @@ This cmdlet returns the default journal location, if one has previously been sav
 PS C:\> Get-DefaultJournalLocation
 ```
 
-Gets the default location, if one has been saved.
+Gets the default location, if one has been saved. Otherwise, returns nothing.
 
 ## PARAMETERS
 

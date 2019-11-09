@@ -1,17 +1,19 @@
-```
+---
 external help file: JournalCli.dll-Help.xml
 Module Name: JournalCli
+online version:
 schema: 2.0.0
-```
+---
 
 # Open-RandomJournalEntry
 
 ## SYNOPSIS
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
 ```
-Open-RandomJournalEntry [-Tags <String[]>] [-RootDirectory <String>] [<CommonParameters>]
+Open-RandomJournalEntry [-Tags <String[]>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,8 +30,8 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -RootDirectory
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -Location
+{{ Fill Location Description }}
 
 ```yaml
 Type: String
