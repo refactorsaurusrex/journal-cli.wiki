@@ -13,8 +13,14 @@ Dynamically generates an index of all journal entries.
 ## SYNTAX
 
 ```
-Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeBodies]
- [-From <DateTime>] [-To <DateTime>] [-Location <String>] [<CommonParameters>]
+Get-JournalIndex 
+	[-OrderBy <String>] 
+	[-Direction <String>] 
+	[-IncludeBodies]
+ 	[-From <DateTime>] 
+ 	[-To <DateTime>] 
+ 	[-Location <String>] 
+ 	[<CommonParameters>]
 ```
 
 ## DESCRIPTION

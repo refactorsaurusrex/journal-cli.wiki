@@ -13,7 +13,7 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-Save-JournalSnapshot [[-Message] <String>] [-Location <String>] [<CommonParameters>]
+Save-JournalSnapshot [-Message <String>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

@@ -13,8 +13,13 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-New-CompiledJournalEntry [-From <DateTime>] [-To <DateTime>] [-Tags <String[]>] [-Location <String>]
- [<CommonParameters>]
+New-CompiledJournalEntry 
+	[-From <DateTime>] 
+	[-To <DateTime>] 
+	[-Tags <String[]>] 
+	[-Location <String>]
+	[-Entries <PSObject<>]
+ 	[<CommonParameters>]
 ```
 
 ## DESCRIPTION

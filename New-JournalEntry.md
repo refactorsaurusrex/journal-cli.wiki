@@ -13,8 +13,12 @@ Creates a new journal entry.
 ## SYNTAX
 
 ```
-New-JournalEntry [-DateOffset <Int32>] [-Tags <String[]>] [-Readme <String>] [-Location <String>]
- [<CommonParameters>]
+New-JournalEntry 
+	[-DateOffset <Int32>] 
+	[-Tags <String[]>] 
+	[-Readme <String>]
+    [-Location <String>]
+ 	[<CommonParameters>]
 ```
 
 ## DESCRIPTION

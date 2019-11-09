@@ -12,7 +12,7 @@ Returns the journal's saved default location on disk, if one exists.
 
 ## SYNTAX
 
-```
+```powershell
 Get-DefaultJournalLocation [<CommonParameters>]
 ```
 

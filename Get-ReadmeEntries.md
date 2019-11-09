@@ -14,13 +14,19 @@ schema: 2.0.0
 
 ### All (Default)
 ```
-Get-ReadmeEntries [-IncludeFuture] [-All] [-Location <String>] [<CommonParameters>]
+Get-ReadmeEntries 
+	[-All] 
+	[-Location <String>] 
+	[<CommonParameters>]
 ```
 
 ### Range
 ```
-Get-ReadmeEntries [-IncludeFuture] [-Period <String>] [-Duration <Int32>] [-Location <String>]
- [<CommonParameters>]
+Get-ReadmeEntries 
+	[-Period <String>] 
+	[-Duration <Int32>] 
+	[-Location <String>]
+	[<CommonParameters>]
 ```
 
 ## DESCRIPTION

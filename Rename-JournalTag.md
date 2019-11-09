@@ -13,7 +13,11 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-Rename-JournalTag [-DryRun] -OldName <String> -NewName <String> [-Location <String>] [<CommonParameters>]
+Rename-JournalTag 
+	-OldName <String> 
+	-NewName <String> 
+	[-DryRun] 
+	[-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

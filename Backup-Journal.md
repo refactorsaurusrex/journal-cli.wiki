@@ -13,8 +13,12 @@ Creates a complete backup of your journal entries.
 ## SYNTAX
 
 ```powershell
-Backup-Journal [-BackupLocation <String>] [-Password <String>] [-SaveParameters] [-Location <String>]
- [<CommonParameters>]
+Backup-Journal 
+	[-BackupLocation <String>] 
+	[-Password <String>] 
+	[-SaveParameters] 
+	[-Location <String>]
+ 	[<CommonParameters>]
 ```
 
 ## DESCRIPTION
