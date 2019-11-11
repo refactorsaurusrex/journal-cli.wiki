@@ -8,7 +8,7 @@ schema: 2.0.0
 # Rename-JournalTag
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Change the name of journal tag.
 
 ## SYNTAX
 
@@ -21,21 +21,65 @@ Rename-JournalTag
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Iterate though all journal entries that contain the specified `OldName` and replaces it with the provided `NewName` name. Use the `-DryRun` switch to generate a list of all entries that would be altered without actually making the changes. 
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Rename-Tag -OldName cant-sleep -NewName insomnia -DryRun
+
+EntryName
+---------
+2019.10.11
+2019.10.31
+2019.11.01
 ```
 
-{{ Add example description here }}
+Displays a list of all entries currently tagged `cant-sleep`, **without** actually renaming the tags to `insomnia`.
+
+### Example 2
+
+```powershell
+PS C:\> Rename-Tag -OldName cant-sleep -NewName insomnia
+```
+
+Finds all entries currently tagged `cant-sleep` and renames the tag to `insomnia`.
 
 ## PARAMETERS
 
+### -OldName
+The name of the currently existing tag that should be renamed.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NewName
+The desired replacement name for the tag.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -DryRun
-{{ Fill DryRun Description }}
+Generates a list of entries that would be altered by the command, without actually making the changes. 
 
 ```yaml
 Type: SwitchParameter
@@ -58,36 +102,6 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NewName
-{{ Fill NewName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -OldName
-{{ Fill OldName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

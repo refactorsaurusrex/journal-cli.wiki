@@ -8,7 +8,7 @@ schema: 2.0.0
 # Save-JournalSnapshot
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a snapshot of the current state of the journal, which can potentially be reviewed or reverted at a later time.
 
 ## SYNTAX
 
@@ -17,16 +17,28 @@ Save-JournalSnapshot [-Message <String>] [-Location <String>] [<CommonParameters
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+All `journal-cli` commands which alter the state of your entry files, such as by adding new entries or renaming tags, automatically create snapshots before and after making the change. However, you can also create manual snapshots at any time by using `Save-JournalSnapshot`. These snapshots can be reviewed or reverted at any time. 
+
+Under the hood, these snapshots are nothing more than git commits. `journal-cli` automatically creates a local git repository for tracking all changes to the journal. You can therefore review or revert every change ever made to your journal simply by using familiar git commands. Refer to the [git integration page](https://journalcli.me/docs/git) for further information.
+
+**NOTE:** The git repository is **never** automatically pushed to a remote server. 
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Save-JournalSnapshot
 ```
 
-{{ Add example description here }}
+Creates a manual snapshot of the journal. If no changes have been made since the last snapshot, the command does nothing.
+
+### Example 2
+
+```powershell
+PS C:\> Save-JournalSnapshot -Message "Edited an old entry"
+```
+
+Creates a manual snapshot of the journal, with the message "Edited an old entry". The message is used as the git commit message.
 
 ## PARAMETERS
 

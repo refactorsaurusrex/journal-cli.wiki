@@ -1,42 +1,27 @@
 # Welcome!
 
-## Background
+Welcome to the `journal-cli` wiki. Here you'll find complete syntax documentation for all `journal-cli` cmdlets. A table of contents is listed below, as well as on the the sidebar to your right. For all other information about this tool, please refer to the documentation website https://journalcli.me. There you'll find a [getting started guide](https://journalcli.me/docs/getting-started), a detailed [feature overview](https://journalcli.me/docs/features), a collection of handy [recipes](https://journalcli.me/docs/recipes), and all sorts of other things. 
 
-## Installation
+Note that this project is _relatively_ new, so some content has yet to be written. Rest assured, I will get that done as soon as I can. 
 
-## General Usage
+# Feedback, Questions, Suggestions
 
-- Creating a new journal
-- Adding new entries
+I'm all ears! [Open an issue](https://github.com/refactorsaurusrex/journal-cli/issues) or email me using the address on [my profile page](https://github.com/refactorsaurusrex). 
 
-## Searching
-
-## Backups
-
-## Privacy & Security
-
-
-
-# Getting Started
-
-- Creating a new journal
-- Adding new entries
-- Backups
-  - CrashPlan
-- Privacy & Security
-  - Veracrypt / Cryptomator / other solution
-- List of available commands
-
-# Cmdlet Index
+# Table of Contents
 
 - [Backup-Journal](https://github.com/refactorsaurusrex/journal-cli/wiki/Backup-Journal)
 - [ConvertTo-Yaml](https://github.com/refactorsaurusrex/journal-cli/wiki/ConvertTo-Yaml)
 - [Get-DefaultJournalLocation](https://github.com/refactorsaurusrex/journal-cli/wiki/Get-DefaultJournalLocation)
 - [Get-JournalEntriesByTag](https://github.com/refactorsaurusrex/journal-cli/wiki/Get-JournalEntriesByTag)
 - [Get-JournalIndex](https://github.com/refactorsaurusrex/journal-cli/wiki/Get-JournalIndex)
+- [Get-ReadmeEntries](https://github.com/refactorsaurusrex/journal-cli/wiki/Get-ReadmeEntries)
+- [New-CompiledJournalEntry](https://github.com/refactorsaurusrex/journal-cli/wiki/New-CompiledJournalEntry)
 - [New-JournalEntry](https://github.com/refactorsaurusrex/journal-cli/wiki/New-JournalEntry)
 - [Open-BackupLocation](https://github.com/refactorsaurusrex/journal-cli/wiki/Open-BackupLocation)
+- [Open-Journal](https://github.com/refactorsaurusrex/journal-cli/wiki/Open-Journal)
+- [Open-JournalEntry](https://github.com/refactorsaurusrex/journal-cli/wiki/Open-JournalEntry)
 - [Open-RandomJournalEntry](https://github.com/refactorsaurusrex/journal-cli/wiki/Open-RandomJournalEntry)
-- [Remove-BackupJournalFiles](https://github.com/refactorsaurusrex/journal-cli/wiki/Remove-BackupJournalFiles)
-- [Rename-JournalTags](https://github.com/refactorsaurusrex/journal-cli/wiki/Rename-JournalTags)
+- [Rename-JournalTag](https://github.com/refactorsaurusrex/journal-cli/wiki/Rename-JournalTag)
+- [Save-JournalSnapshot](https://github.com/refactorsaurusrex/journal-cli/wiki/Save-JournalSnapshot)
 - [Set-DefaultJournalLocation](https://github.com/refactorsaurusrex/journal-cli/wiki/Set-DefaultJournalLocation)

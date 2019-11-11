@@ -17,7 +17,7 @@ Set-DefaultJournalLocation [-Location] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Setting the default location for the journal allows you to omit the `-RootDirectory` parameter from most other `JournalCli` cmdlets. Further, you can have one _default_ journal location while also maintaining other, secondary locations where additional journals are stored. When executing commands against a secondary journal location, the `-RootDirectory` will be necessary in order to override the default.
+Setting the default location for the journal allows you to omit the `-Location` parameter from most other `JournalCli` cmdlets. Further, you can have one _default_ journal location while also maintaining other, secondary locations where additional journals are stored. When executing commands against a secondary journal location, the `-Location` will be necessary in order to override the default.
 
 ## EXAMPLES
 
