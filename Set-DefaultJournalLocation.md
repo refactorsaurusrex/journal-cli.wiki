@@ -32,7 +32,7 @@ Sets the default journal location to `C:\Users\EHumperdinck\Documents\Journal`
 ## PARAMETERS
 
 ### -Location
-The full path to the default journal's root directory.
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String

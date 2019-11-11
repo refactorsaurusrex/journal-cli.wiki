@@ -8,7 +8,7 @@ schema: 2.0.0
 # Open-BackupLocation
 
 ## SYNOPSIS
-Opens the journal backup location, using the default file viewer for the operating system. 
+Opens the journal backup location, using the default operating system file viewer. 
 
 ## SYNTAX
 
@@ -17,7 +17,7 @@ Open-BackupLocation [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-If the journal backup location has previously been saved, this command will open that directory using your system's file viewer.
+If the journal backup location has previously been saved, this command will open that directory using your system's file viewer. Otherwise, it will do nothing.
 
 ## EXAMPLES
 
@@ -26,7 +26,7 @@ If the journal backup location has previously been saved, this command will open
 PS C:\> Open-BackupLocation
 ```
 
-Opens the saved backup location, if it exists. Otherwise, will produce an error. 
+Opens the saved backup location, if it exists. Otherwise, it does nothing.
 
 ## PARAMETERS
 

@@ -22,7 +22,7 @@ New-JournalEntry
 ```
 
 ## DESCRIPTION
-Creates a new markdown-based journal entry file in the specified root directory.
+Creates a new markdown-based journal entry with the provided tags and readme value, and opens it for writing using the default editor for `.md` files. If an entry already exists for the specified date, you will be prompted to open it for further editing. In this case, the provided tags and readme value are discarded.
 
 ## EXAMPLES
 
@@ -32,7 +32,7 @@ Creates a new markdown-based journal entry file in the specified root directory.
 New-JournalEntry -Tags work,running,exciting-day
 ```
 
-Creates a new journal entry for today, tagged "running", "work", and "exciting-day".
+Creates a new journal entry for today, tagged `running`, `work`, and `exciting-day`.
 
 ### EXAMPLE 2
 
@@ -59,11 +59,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -Tags
+An array of strings to apply to the entry as tags. Multiword tags should not have spaces. Instead, separate words by dashes or underscores.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -114,11 +114,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Tags
-An array of strings to apply to the entry as tags. Multiword tags should not have spaces. Instead, separate words by dashes or underscores.
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 

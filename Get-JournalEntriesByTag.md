@@ -147,6 +147,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -To
+Filters included journal entries to those which were written on or before the specified date.
+
+```yaml
+Type: DateTime
+Parameter Sets: Range
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -IncludeBodies
 Includes the full text content of each returned journal entry. 
 
@@ -162,20 +177,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-The root directory for the journal.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Tags
 An array of tags used to filter the list of journal entries. 
@@ -192,12 +193,12 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -To
-Filters included journal entries to those which were written on or before the specified date.
+### -Location
+The root directory for the journal.
 
 ```yaml
-Type: DateTime
-Parameter Sets: Range
+Type: String
+Parameter Sets: (All)
 Aliases:
 
 Required: False

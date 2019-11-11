@@ -8,7 +8,7 @@ schema: 2.0.0
 # Open-Journal
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Opens the journal's location on disk using the default operating system file viewer.
 
 ## SYNTAX
 
@@ -17,26 +17,35 @@ Open-Journal [-To <String>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Opens the journal's location on disk using the default operating system file viewer, and navigates to the specified subdirectory. By default, it will open to the current month directory. Use the `-To` parameter to navigate to a different location, such as the current year or the journal's root directory.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Open-Journal
 ```
 
-{{ Add example description here }}
+Opens the journal and navigates to the current month directory.
+
+### Example 2
+
+```powershell
+PS C:\> Open-Journal -To CurrentYear
+```
+
+Opens the journal and navigates to the current year directory.
 
 ## PARAMETERS
 
-### -Location
-{{ Fill Location Description }}
+### -To
+Specifies the location in the journal's file structure. The default is `CurrentMonth`.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
+Accepted values: CurrentMonth, CurrentYear, Root
 
 Required: False
 Position: Named
@@ -45,14 +54,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -To
-{{ Fill To Description }}
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
-Accepted values: CurrentMonth, CurrentYear, Root
 
 Required: False
 Position: Named

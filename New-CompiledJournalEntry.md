@@ -7,7 +7,10 @@ schema: 2.0.0
 
 # New-CompiledJournalEntry
 
+> This cmdlet will be included in a future release.
+
 ## SYNOPSIS
+
 {{ Fill in the Synopsis }}
 
 ## SYNTAX
@@ -37,7 +40,7 @@ PS C:\> {{ Add example code here }}
 ## PARAMETERS
 
 ### -From
-{{ Fill From Description }}
+Filters the index to journal entries that were written on or after the specified date.
 
 ```yaml
 Type: DateTime
@@ -51,11 +54,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-{{ Fill Location Description }}
+### -To
+Filters the index to journal entries that were written on or before the specified date.
 
 ```yaml
-Type: String
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
@@ -81,11 +84,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -To
-{{ Fill To Description }}
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
-Type: DateTime
+Type: String
 Parameter Sets: (All)
 Aliases:
 
