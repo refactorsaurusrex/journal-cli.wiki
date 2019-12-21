@@ -12,43 +12,17 @@ Returns an index of journal entries which include the specified tags.
 
 ## SYNTAX
 
-### Any (Default)
 ```
-Get-JournalEntriesByTag 
-  -Tags <String[]> 
-  [-IncludeBodies] 
-  [-Any] 
-  [-Location <String>]
-  [<CommonParameters>]
-```
-
-### All
-```
-Get-JournalEntriesByTag 
-  -Tags <String[]> 
-  [-IncludeBodies] 
-  [-All] 
-  [-Location <String>]
-  [<CommonParameters>]
-```
-
-### Range
-```
-Get-JournalEntriesByTag 
-  -Tags <String[]> 
-  [-IncludeBodies] 
-  [-From <DateTime>] 
-  [-To <DateTime>]
-  [-Location <String>] 
-  [<CommonParameters>]
+Get-JournalEntriesByTag -Tags <String[]> [-IncludeBodies] [-All] [-From <DateTime>] [-To <DateTime>]
+ [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 Dynamically generates an index of journal entries, filtered by tags and/or dates. Optionally, will include the full text of each entry which can then be read directly from the command line.
 
-## EXAMPLES
+See the [recipes page](https://journalcli.me/docs/recipes) for examples of paginating through the full text content of each entry.
 
-> See the [recipes page](https://journalcli.me/docs/recipes) for examples of paginating through the full text content of each entry.
+## EXAMPLES
 
 ### Example 1
 
@@ -61,7 +35,7 @@ work        141 {2018.01.08, 2018.01.09, 2018.01.10, 2018.01.11…}
 vacation      1 {2019.10.11}
 ```
 
-Returns all journal entries that are tagged either `work` or `vacation`. (The `-Any` switch is used implicitly.)
+Returns all journal entries that are tagged either `work` or `vacation`. 
 
 ### Example 2
 
@@ -107,22 +81,7 @@ Filters included journal entries to those which include _all_ specified tags.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: All
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Any
-Filters included journal entries to those which include _any_ of the tags specified.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: Any
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -137,22 +96,7 @@ Filters included journal entries to those which were written on or after the spe
 
 ```yaml
 Type: DateTime
-Parameter Sets: Range
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -To
-Filters included journal entries to those which were written on or before the specified date.
-
-```yaml
-Type: DateTime
-Parameter Sets: Range
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -177,6 +121,20 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Location
+The root directory for the journal.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Tags
 An array of tags used to filter the list of journal entries. 
@@ -193,11 +151,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-The root directory for the journal.
+### -To
+Filters included journal entries to those which were written on or before the specified date.
 
 ```yaml
-Type: String
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 

@@ -13,11 +13,7 @@ Change the name of journal tag.
 ## SYNTAX
 
 ```
-Rename-JournalTag 
-  -OldName <String> 
-  -NewName <String> 
-  [-DryRun] 
-  [-Location <String>] [<CommonParameters>]
+Rename-JournalTag [-DryRun] -OldName <String> -NewName <String> [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -48,36 +44,6 @@ Finds all entries currently tagged `cant-sleep` and renames the tag to `insomnia
 
 ## PARAMETERS
 
-### -OldName
-The name of the currently existing tag that should be renamed.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NewName
-The desired replacement name for the tag.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -DryRun
 Generates a list of entries that would be altered by the command, without actually making the changes. 
 
@@ -102,6 +68,36 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NewName
+The desired replacement name for the tag.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OldName
+The name of the currently existing tag that should be renamed.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

@@ -12,19 +12,24 @@ Opens the specified journal entry using system's default editor for `.md` files.
 
 ## SYNTAX
 
+### Date (Default)
+```
+Open-JournalEntry [[-Date] <DateTime>] [-Location <String>] [<CommonParameters>]
+```
+
 ### Entry
 ```
 Open-JournalEntry [[-Entry] <IJournalEntry>] [-Location <String>] [<CommonParameters>]
 ```
 
+### Last
+```
+Open-JournalEntry [-Last] [-Location <String>] [<CommonParameters>]
+```
+
 ### Name
 ```
 Open-JournalEntry [[-EntryName] <String>] [-Location <String>] [<CommonParameters>]
-```
-
-### Date
-```
-Open-JournalEntry [[-Date] <DateTime>] [-Location <String>] [<CommonParameters>]
 ```
 
 ### DateOffset
@@ -102,7 +107,7 @@ Aliases:
 Required: False
 Position: 0
 Default value: None
-Accept pipeline input: True (ByValue)
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -133,6 +138,21 @@ Required: False
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Last
+{{ Fill Last Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: Last
+Aliases:
+
+Required: False
+Position: 0
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

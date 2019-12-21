@@ -13,7 +13,8 @@ Opens a randomly selected journal entry using the system's default markdown edit
 ## SYNTAX
 
 ```
-Open-RandomJournalEntry [-Tags <String[]>] [-Location <String>] [<CommonParameters>]
+Open-RandomJournalEntry [-From <DateTime>] [-To <DateTime>] -Year <Int32> [-Tags <String[]>]
+ [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -61,11 +62,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -To
-Filters the index to journal entries that were written on or before the specified date.
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
-Type: DateTime
+Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -91,15 +92,30 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -To
+Filters the index to journal entries that were written on or before the specified date.
 
 ```yaml
-Type: String
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
 Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Year
+{{ Fill Year Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

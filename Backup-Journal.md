@@ -12,13 +12,9 @@ Creates a complete backup of your journal entries.
 
 ## SYNTAX
 
-```powershell
-Backup-Journal 
-  [-BackupLocation <String>] 
-  [-Password <String>] 
-  [-SaveParameters] 
-  [-Location <String>]
-  [<CommonParameters>]
+```
+Backup-Journal [-BackupLocation <String>] [-Password <String>] [-SaveParameters] [-Location <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -60,6 +56,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Location
+The path to the root directory for the journal. This is required if it has not been previously saved using the `Set-DefaultJournalLocation` cmdlet.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Password
 The password to apply to the zip archive. If none is provided, the archive will not be password protected.
 
@@ -80,21 +91,6 @@ Saves the specified password and/or location for future use.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Location
-The path to the root directory for the journal. This is required if it has not been previously saved using the `Set-DefaultJournalLocation` cmdlet.
-
-```yaml
-Type: String
 Parameter Sets: (All)
 Aliases:
 

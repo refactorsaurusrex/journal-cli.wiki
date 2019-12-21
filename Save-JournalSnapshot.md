@@ -13,7 +13,7 @@ Creates a snapshot of the current state of the journal, which can potentially be
 ## SYNTAX
 
 ```
-Save-JournalSnapshot [-Message <String>] [-Location <String>] [<CommonParameters>]
+Save-JournalSnapshot [[-Message] <String>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

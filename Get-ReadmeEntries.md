@@ -14,19 +14,13 @@ Lists readme entries which are due to be re-read.
 
 ### All (Default)
 ```
-Get-ReadmeEntries 
-  [-All] 
-  [-Location <String>] 
-  [<CommonParameters>]
+Get-ReadmeEntries [-IncludeFuture] [-All] [-Location <String>] [<CommonParameters>]
 ```
 
 ### Range
 ```
-Get-ReadmeEntries 
-  [-Period <String>] 
-  [-Duration <Int32>] 
-  [-Location <String>]
-  [<CommonParameters>]
+Get-ReadmeEntries [-IncludeFuture] [-Period <String>] [-Duration <Int32>] [-Location <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -92,14 +86,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Period
-Specifies a period of time - Years, Months or Days - used to filter the number of readme entries returned. This parameter can only be used in conjunction with `-Duration`, documented above.
+### -IncludeFuture
+{{ Fill IncludeFuture Description }}
 
 ```yaml
-Type: String
-Parameter Sets: Range
+Type: SwitchParameter
+Parameter Sets: (All)
 Aliases:
-Accepted values: Years, Months, Days
 
 Required: False
 Position: Named
@@ -115,6 +108,22 @@ The root directory for the journal to search for entries. This is only required 
 Type: String
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Period
+Specifies a period of time - Years, Months or Days - used to filter the number of readme entries returned. This parameter can only be used in conjunction with `-Duration`, documented above.
+
+```yaml
+Type: String
+Parameter Sets: Range
+Aliases:
+Accepted values: Years, Months, Days
 
 Required: False
 Position: Named

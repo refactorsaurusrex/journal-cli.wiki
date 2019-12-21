@@ -13,7 +13,7 @@ Opens the journal's location on disk using the default operating system file vie
 ## SYNTAX
 
 ```
-Open-Journal [-To <String>] [-Location <String>] [<CommonParameters>]
+Open-Journal [-To <String>] [-Date <DateTime>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,14 +38,13 @@ Opens the journal and navigates to the current year directory.
 
 ## PARAMETERS
 
-### -To
-Specifies the location in the journal's file structure. The default is `CurrentMonth`.
+### -Date
+{{ Fill Date Description }}
 
 ```yaml
-Type: String
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
-Accepted values: CurrentMonth, CurrentYear, Root
 
 Required: False
 Position: Named
@@ -61,6 +60,22 @@ The root directory for the journal to search for entries. This is only required 
 Type: String
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -To
+Specifies the location in the journal's file structure. The default is `CurrentMonth`.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: CurrentMonth, CurrentYear, Root
 
 Required: False
 Position: Named

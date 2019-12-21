@@ -12,7 +12,7 @@ Converts an object to a Yaml-formatted string.
 
 ## SYNTAX
 
-```powershell
+```
 ConvertTo-Yaml [-Value] <PSObject> [<CommonParameters>]
 ```
 

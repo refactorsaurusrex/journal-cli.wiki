@@ -13,12 +13,8 @@ Creates a new journal entry.
 ## SYNTAX
 
 ```
-New-JournalEntry 
-  [-DateOffset <Int32>] 
-  [-Tags <String[]>] 
-  [-Readme <String>]
-  [-Location <String>]
-  [<CommonParameters>]
+New-JournalEntry [-DateOffset <Int32>] [-Tags <String[]>] [-Readme <String>] [-Location <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -59,11 +55,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Tags
-An array of strings to apply to the entry as tags. Multiword tags should not have spaces. Instead, separate words by dashes or underscores.
+### -Location
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -77,7 +73,7 @@ Accept wildcard characters: False
 ### -Readme
 A date expressed as a string, or a duration of time from the date of the journal entry, when the journal entry should be re-read. 
 
-#### Date Expressions
+**Date Expressions**
 
 Date expressions are parsed using [.NET's DateTime.Parse()](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netcore-3.0) method which can successfully handle any common culture-specific formats. Examples valid for United States English include:
 
@@ -87,7 +83,7 @@ Date expressions are parsed using [.NET's DateTime.Parse()](https://docs.microso
 - 11-8-2019
 - Friday November 8, 2019
 
-#### Duration Expressions
+**Duration Expressions**
 
 Valid durations are expressed as an integer, followed by a single space, followed by one of the following periods:
 
@@ -114,11 +110,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Location
-The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
+### -Tags
+An array of strings to apply to the entry as tags. Multiword tags should not have spaces. Instead, separate words by dashes or underscores.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

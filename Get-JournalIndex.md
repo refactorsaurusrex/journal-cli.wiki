@@ -13,14 +13,8 @@ Dynamically generates an index of all journal entries.
 ## SYNTAX
 
 ```
-Get-JournalIndex 
-  [-OrderBy <String>] 
-  [-Direction <String>] 
-  [-IncludeBodies]
-  [-From <DateTime>] 
-  [-To <DateTime>] 
-  [-Location <String>] 
-  [<CommonParameters>]
+Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeBodies] [-From <DateTime>] [-To <DateTime>]
+ [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -48,22 +42,6 @@ A truncated view of a journal index.
 
 ## PARAMETERS
 
-### -OrderBy
-The sort field.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-Accepted values: Count, Name
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Direction
 The sort order.
 
@@ -82,21 +60,6 @@ Accept wildcard characters: False
 
 ### -From
 Filters the index to journal entries that were written on or after the specified date.
-
-```yaml
-Type: DateTime
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -To
-Filters the index to journal entries that were written on or before the specified date.
 
 ```yaml
 Type: DateTime
@@ -130,6 +93,37 @@ The root directory for the journal to search for entries. This is only required 
 
 ```yaml
 Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OrderBy
+The sort field.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: Count, Name
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -To
+Filters the index to journal entries that were written on or before the specified date.
+
+```yaml
+Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
