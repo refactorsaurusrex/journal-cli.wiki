@@ -24,7 +24,7 @@ Get-ReadmeEntries [-IncludeFuture] [-Period <String>] [-Duration <Int32>] [-Loca
 ```
 
 ## DESCRIPTION
-Retrieves a list of all readme journal entries which are due to be re-read. More precisely, the date or duration specified on these entries is on or before _today_. The list can be limited to entries which became due for re-reading within a certain range of time, such as over the last year or 18 months. 
+Retrieves a list of all readme journal entries which are due to be re-read. More precisely, it returns entries that have a readme date on or before _today_. The list can be limited to entries which became due for re-reading within a certain range of time, such as over the last year or 18 months. 
 
 ## EXAMPLES
 
@@ -57,7 +57,7 @@ Retrieves all readme entries which have elapsed over the past year.
 ## PARAMETERS
 
 ### -All
-Returns all readme entries which have elapsed prior to today. This is the implicit default and does not need to be explicitly provided. 
+Returns all readme entries which have elapsed prior to today. This is the default and does not need to be explicitly provided. 
 
 ```yaml
 Type: SwitchParameter
@@ -77,21 +77,6 @@ A number, greater than or equal to 1, which specifies the number of _Periods_ to
 ```yaml
 Type: Int32
 Parameter Sets: Range
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -IncludeFuture
-{{ Fill IncludeFuture Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
 Aliases:
 
 Required: False

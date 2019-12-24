@@ -38,21 +38,6 @@ Opens the journal and navigates to the current year directory.
 
 ## PARAMETERS
 
-### -Date
-{{ Fill Date Description }}
-
-```yaml
-Type: DateTime
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Location
 The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 

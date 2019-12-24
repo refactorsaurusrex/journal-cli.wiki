@@ -108,7 +108,7 @@ Accept wildcard characters: False
 ```
 
 ### -Year
-{{ Fill Year Description }}
+Limits the pool of possible journal entries to the specified year.
 
 ```yaml
 Type: Int32

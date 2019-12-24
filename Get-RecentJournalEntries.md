@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-RecentJournalEntries
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Returns the file names for recent journal entries, ordered from most to least recent. 
 
 ## SYNTAX
 
@@ -17,21 +17,29 @@ Get-RecentJournalEntries [-Limit <Int32>] [-Location <String>] [<CommonParameter
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Returns the file names for recent journal entries, ordered from most to least recent. By default, all entries names are returned. Use the `-Limit` parameter to only return a limited number of entries. 
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-RecentJournalEntries
 ```
 
-{{ Add example description here }}
+Returns all journal entry file names, ordered from most to least recent. 
+
+### Example 2
+
+```powershell
+PS C:\> Get-RecentJournalEntries -Limit 100
+```
+
+Returns the 100 most recently journal entry file names, ordered from most to least recent. 
 
 ## PARAMETERS
 
 ### -Limit
-{{ Fill Limit Description }}
+The number of entries to returns. If not specified, all entries are returned. 
 
 ```yaml
 Type: Int32
@@ -46,7 +54,7 @@ Accept wildcard characters: False
 ```
 
 ### -Location
-{{ Fill Location Description }}
+The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 
 ```yaml
 Type: String

@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-JournalIndex
 
 ## SYNOPSIS
-Dynamically generates an index of all journal entries. 
+Indexes your journal by tag.
 
 ## SYNTAX
 
@@ -18,7 +18,7 @@ Get-JournalIndex [-OrderBy <String>] [-Direction <String>] [-IncludeBodies] [-Fr
 ```
 
 ## DESCRIPTION
-Dynamically generates an index of all journal entries by tag. Use this to see which tags have been used, how often the tags have been used, and to which journal entries tags have been applied. 
+Dynamically generates an index of all journal entries by tag. Use this to see which tags have been used, how often they have been used, and which journal entries contain specific tags. 
 
 ## EXAMPLES
 
