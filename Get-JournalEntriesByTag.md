@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-JournalEntriesByTag
 
 ## SYNOPSIS
-Returns an index of journal entries which include the specified tags.
+Returns a journal index consisting only of entries that contain specified tags and, optionally, falls within a specific date range. 
 
 ## SYNTAX
 
@@ -18,9 +18,7 @@ Get-JournalEntriesByTag -Tags <String[]> [-IncludeBodies] [-All] [-From <DateTim
 ```
 
 ## DESCRIPTION
-Dynamically generates an index of journal entries, filtered by tags and/or dates. Optionally, will include the full text of each entry which can then be read directly from the command line.
-
-See the [recipes page](https://journalcli.me/docs/recipes) for examples of paginating through the full text content of each entry.
+In contrast with `Get-JournalIndex` which returns an index of all entries, this cmdlet returns an index that only consists of entries containing specific tags and, optionally, filters out entries that were written outside a specific date range. By default, this cmdlet returns the headers from each included entry. The complete journal entry content is returned if the `IncludeBodies` switch is used. See the [recipes page](https://journalcli.me/docs/recipes) for examples of paginating through the full text content of each entry.
 
 ## EXAMPLES
 
