@@ -40,8 +40,6 @@ Open-JournalEntry [[-DateOffset] <Int32>] [-Location <String>] [<CommonParameter
 ## DESCRIPTION
 Opens a specific journal entry for editing or reading using the system's default markdown editor. Entries can be referenced by relative or specific date, file name, or by piping in journal entry objects from other cmdlets. 
 
-See https://journalcli.me/docs/features#reading-entries-with-a-markdown-editor for further information.
-
 ## EXAMPLES
 
 ### Example 1
@@ -51,7 +49,7 @@ PS C:\> Open-JournalEntry '2019.01.02'
 PS C:\> Open-JournalEntry '2019.01.02.md'
 ```
 
-Opens the entry for January 1st, 2019. If an entry does not exist for that date, an error is produced. 
+Opens the entry for January 1, 2019. If an entry does not exist for that date, an error is returned. 
 
 ### Example 2
 
@@ -59,7 +57,7 @@ Opens the entry for January 1st, 2019. If an entry does not exist for that date,
 PS C:\> Open-JournalEntry (Get-Date -Year 2019 -Month 7 -Day 19)
 ```
 
-Opens the entry for July 19th, 2019 or throws an error if it doesn't exist. **Tip:** You can use `Get-Date` to swap out the day, year, or month value for a different one in order to easily produce the desired date. For example, if today's date is November 11th 2019 and I run `Get-Date -Day 5`, PowerShell will return November 5th 2019. 
+Opens the entry for July 19th, 2019 or throws an error if it doesn't exist. **Pro Tip:** You can use `Get-Date` to swap out the day, year, or month value in order to easily produce the desired date. For example, if today's date is November 11th 2019 and I run `Get-Date -Day 5`, PowerShell will return November 5th 2019. 
 
 ### Example 3
 
@@ -73,7 +71,7 @@ Opens yesterday's entry.
 
 ```powershell
 PS C:\> Get-JournalEntriesByTag -Tags insomnia | 
-  			select -ExpandProperty entries | 
+  			Select-Object -ExpandProperty entries | 
   			Open-JournalEntry
 ```
 
@@ -142,7 +140,7 @@ Accept wildcard characters: False
 ```
 
 ### -Last
-{{ Fill Last Description }}
+Opens the most recent journal entry.
 
 ```yaml
 Type: SwitchParameter

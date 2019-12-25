@@ -58,7 +58,7 @@ Accept wildcard characters: False
 ```
 
 ### -Message
-{{ Fill Message Description }}
+A short message that describes the current state of the journal. This should be less than approximately 75 characters.
 
 ```yaml
 Type: String
