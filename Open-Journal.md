@@ -38,6 +38,21 @@ Opens the journal and navigates to the current year directory.
 
 ## PARAMETERS
 
+### -Date
+A specific date for which to open a new journal entry. You can use a string representation of a date, such as `'2019.12.20'`, or create a date using, for example,`Get-Date -Day 10` which replaces the `Day` element from current date with `10`. If today is January 22, 2020, `Get-Date -Day 10` would return January 10, 2020.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Location
 The root directory for the journal to search for entries. This is only required if no default journal location has been set, or to search a non-default location.
 

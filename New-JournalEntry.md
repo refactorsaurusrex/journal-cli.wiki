@@ -13,8 +13,8 @@ Creates a new journal entry.
 ## SYNTAX
 
 ```
-New-JournalEntry [-DateOffset <Int32>] [-Tags <String[]>] [-Readme <String>] [-Location <String>]
- [<CommonParameters>]
+New-JournalEntry [-DateOffset <Int32>] [-Tags <String[]>] [-Readme <String>] [-Date <DateTime>]
+ [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -39,6 +39,21 @@ New-JournalEntry -DateOffset -1
 Creates a new journal entry for yesterday.
 
 ## PARAMETERS
+
+### -Date
+A specific date for which to create a new journal entry. You can use a string representation of a date, such as `'2019.12.20'`, or create a date using, for example,`Get-Date -Day 10` which replaces the `Day` element from current date with `10`. If today is January 22, 2020, `Get-Date -Day 10` would return January 10, 2020.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -DateOffset
 An integer representing the number of days to offset from today's date. For example, -1 represents yesterday. The default is 0, meaning today.

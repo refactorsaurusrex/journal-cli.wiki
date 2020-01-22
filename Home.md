@@ -25,3 +25,4 @@ I'm all ears! [Open an issue](https://github.com/refactorsaurusrex/journal-cli/i
 - [Rename-JournalTag](https://github.com/refactorsaurusrex/journal-cli/wiki/Rename-JournalTag)
 - [Save-JournalSnapshot](https://github.com/refactorsaurusrex/journal-cli/wiki/Save-JournalSnapshot)
 - [Set-DefaultJournalLocation](https://github.com/refactorsaurusrex/journal-cli/wiki/Set-DefaultJournalLocation)
+- [Suspend-JournalCliUpdateChecks](https://github.com/refactorsaurusrex/journal-cli/wiki/Suspend-JournalCliUpdateChecks)
