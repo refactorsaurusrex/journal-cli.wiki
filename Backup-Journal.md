@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Creates a complete backup of your journal entries.
 
+**Alias:** `bj`
+
 ## SYNTAX
 
 ```

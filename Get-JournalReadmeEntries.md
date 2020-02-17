@@ -5,7 +5,7 @@ online version:
 schema: 2.0.0
 ```
 
-# Get-ReadmeEntries
+# Get-JournalReadmeEntries
 
 ## SYNOPSIS
 Lists readme entries which are due to be re-read.
@@ -14,12 +14,12 @@ Lists readme entries which are due to be re-read.
 
 ### All (Default)
 ```
-Get-ReadmeEntries [-All] [-Location <String>] [<CommonParameters>]
+Get-JournalReadmeEntries [-All] [-Location <String>] [<CommonParameters>]
 ```
 
 ### Range
 ```
-Get-ReadmeEntries [-Period <String>] [-Duration <Int32>] [-Location <String>] [<CommonParameters>]
+Get-JournalReadmeEntries [-Period <String>] [-Duration <Int32>] [-Location <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,7 +29,7 @@ Retrieves a list of all readme journal entries which are due to be re-read. More
 
 ### Example 1
 ```powershell
-> Get-ReadmeEntries -Period Years -Duration 1 | Format-List
+> Get-JournalReadmeEntries -Period Years -Duration 1 | Format-List
 
 ReadmeDate : Saturday, August 27, 2019
 Headers    : {## ReadMe:}

@@ -5,7 +5,7 @@ online version:
 schema: 2.0.0
 ```
 
-# Set-DefaultJournalLocation
+# Set-JournalDefaultLocation
 
 ## SYNOPSIS
 Sets the default location on disk for the journal.
@@ -13,7 +13,7 @@ Sets the default location on disk for the journal.
 ## SYNTAX
 
 ```
-Set-DefaultJournalLocation [-Location] <String> [<CommonParameters>]
+Set-JournalDefaultLocation [-Location] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,7 +24,7 @@ Setting the default location for the journal allows you to omit the `-Location` 
 ### Example 1
 
 ```powershell
-PS C:\> Set-DefaultJournalLocation C:\Users\EHumperdinck\Documents\Journal
+PS C:\> Set-JournalDefaultLocation C:\Users\EHumperdinck\Documents\Journal
 ```
 
 Sets the default journal location to `C:\Users\EHumperdinck\Documents\Journal`

@@ -5,25 +5,28 @@ online version:
 schema: 2.0.0
 ```
 
-# Get-DefaultJournalLocation
+# Get-JournalDefaultLocation
 
 ## SYNOPSIS
+
 Returns the journal's saved default location on disk, if one exists. 
 
 ## SYNTAX
 
 ```
-Get-DefaultJournalLocation [<CommonParameters>]
+Get-JournalDefaultLocation [<CommonParameters>]
 ```
 
 ## DESCRIPTION
+
 Returns the default journal location, if one has previously been saved using `Set-DefaultJournalLocation`.
 
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
-PS C:\> Get-DefaultJournalLocation
+PS C:\> Get-JournalDefaultLocation
 ```
 
 Gets the default location, if one has been saved. Otherwise, returns nothing.
@@ -31,6 +34,7 @@ Gets the default location, if one has been saved. Otherwise, returns nothing.
 ## PARAMETERS
 
 ### CommonParameters
+
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
@@ -44,3 +48,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+

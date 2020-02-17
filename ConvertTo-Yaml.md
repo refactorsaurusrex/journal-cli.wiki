@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Converts an object to a Yaml-formatted string.
 
+**Alias:** `cty`
+
 ## SYNTAX
 
 ```

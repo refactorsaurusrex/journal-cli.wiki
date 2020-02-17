@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Creates a snapshot of the current state of the journal, which can potentially be reviewed or reverted at a later time.
 
+**Alias:** `sjs`
+
 ## SYNTAX
 
 ```

@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Opens the specified journal entry using system's default editor for `.md` files.
 
+**Alias:** `oje`
+
 ## SYNTAX
 
 ### Date (Default)

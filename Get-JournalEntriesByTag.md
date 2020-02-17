@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Returns a journal index consisting only of entries that contain specified tags and, optionally, falls within a specific date range. 
 
+**Alias:** `gjt`
+
 ## SYNTAX
 
 ```

@@ -8,6 +8,8 @@ schema: 2.0.0
 # Get-RecentJournalEntries
 
 ## SYNOPSIS
+**This cmdlet is obsolete. Use `Get-JournalFiles` instead.**
+
 Returns the file names for recent journal entries, ordered from most to least recent. 
 
 ## SYNTAX

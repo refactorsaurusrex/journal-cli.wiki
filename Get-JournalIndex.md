@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Indexes your journal by tag.
 
+**Alias:** `gji`
+
 ## SYNTAX
 
 ```

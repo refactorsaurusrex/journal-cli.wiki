@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Creates a new journal entry.
 
+**Alias:** `nj`
+
 ## SYNTAX
 
 ```

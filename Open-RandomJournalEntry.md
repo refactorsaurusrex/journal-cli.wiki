@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Opens a randomly selected journal entry using the system's default markdown editor.
 
+**Alias:** `orj`
+
 ## SYNTAX
 
 ```

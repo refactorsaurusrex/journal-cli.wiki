@@ -10,6 +10,8 @@ schema: 2.0.0
 ## SYNOPSIS
 Opens the journal's location on disk using the default operating system file viewer.
 
+**Alias:** `oj`
+
 ## SYNTAX
 
 ```
