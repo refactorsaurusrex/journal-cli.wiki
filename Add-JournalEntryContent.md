@@ -54,7 +54,10 @@ Adds the specified *multi-line* text to today's journal entry. If an entry doesn
 ### Example 4
 
 ```powershell
-PS C:\> Add-JournalEntryContent "Someone made really weak coffee at the office today. Very disappoointing", "On the other hand, lunch was catered today and it was really tasty." -Header "### Today" -Tags work
+PS C:\> Add-JournalEntryContent "Someone made really weak coffee at the office today. Very disappointing", 
+  "On the other hand, lunch was catered today and it was really tasty." 
+  -Header "### Today" 
+  -Tags work
 ```
 
 Adds the specified *multi-line* text to today's journal entry, with each element of the array corresponding to a new paragraph. If an entry doesn't yet exist for today, one is created. The text is inserted under the custom H3 header `## Today`. If the header doesn't already exist, it will be added. The tag `work` is also added, if it doesn't already exist. 
